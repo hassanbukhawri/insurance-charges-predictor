@@ -1,0 +1,38 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Data files (downloaded at runtime)
+*.zip
+*.txt.gz
+household_power_consumption.txt
+
+# Trained model artifacts (optional — uncomment if you save models)
+# *.pkl
+# *.joblib
+# *.h5
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Gradio temp files
+gradio_cached_examples/
+flagged/
